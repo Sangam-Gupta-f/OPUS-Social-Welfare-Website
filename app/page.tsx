@@ -5,6 +5,13 @@ import { Footer } from "@/components/footer";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { ArrowRight, Users, BookOpen, Heart, Award, Quote } from "lucide-react";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 
 export default function Home() {
   return (
@@ -76,18 +83,83 @@ export default function Home() {
                 </div>
               </div>
             </div>
-
             {/* Right Image */}
-            <div className="relative h-96 md:h-full ">
+            {/* Right Image Carousel */}
+            <div className="relative w-full">
               <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-secondary/20 rounded-2xl blur-3xl"></div>
-              <Image
-                src="/images/hero1.jpeg"
-                alt="OPUS Foundation Logo"
-                width={400}
-                height={400}
-                className="relative w-full h-full object-cover drop-shadow-2xl border border-border rounded-2xl"
-              />
+
+              <Carousel
+                opts={{
+                  align: "start",
+                  loop: true,
+                }}
+                className="relative w-full"
+              >
+                <CarouselContent className="ml-0">
+                  {[
+                    {
+                      src: "/images/hero1.jpeg",
+                      alt: "OPUS Foundation Social Welfare Activities",
+                    },
+                    {
+                      src: "/images/OPUS-foundation4.jpeg",
+                      alt: "Women Empowerment Program",
+                    },
+                    {
+                      src: "/images/OPUS-foundation1.jpeg",
+                      alt: "Education and Community Development",
+                    },
+                    {
+                      src: "/images/OPUS-foundation2.jpeg",
+                      alt: "Social Awareness Program",
+                    },
+                    {
+                      src: "/images/OPUS-foundation3.jpeg",
+                      alt: "Social Awareness Program",
+                    },
+                    {
+                      src: "/images/OPUS-foundation6.jpeg",
+                      alt: "Social Awareness Program",
+                    },
+                    {
+                      src: "/images/OPUS-foundation5.jpeg",
+                      alt: "Social Awareness Program",
+                    },
+
+                    {
+                      src: "/images/hero1.jpeg",
+                      alt: "Social Awareness Program",
+                    },
+                    {
+                      src: "/images/i1.jpeg",
+                      alt: "Social Awareness Program",
+                    },
+                    {
+                      src: "/images/opus-group.jpeg",
+                      alt: "Social Awareness Program",
+                    },
+                  ].map((image, index) => (
+                    <CarouselItem key={index} className="pl-0">
+                      <div className="w-full h-[400px] sm:h-[450px] md:h-[500px] overflow-hidden rounded-2xl border border-border">
+                        <Image
+                          src={image.src}
+                          alt={image.alt}
+                          width={800}
+                          height={600}
+                          priority={index === 0}
+                          sizes="(max-width: 768px) 100vw, 50vw"
+                          className="w-full h-full object-cover object-center"
+                        />
+                      </div>
+                    </CarouselItem>
+                  ))}
+                </CarouselContent>
+
+                <CarouselPrevious className="left-3" />
+                <CarouselNext className="right-3" />
+              </Carousel>
             </div>
+            ```
           </div>
         </div>
       </section>
@@ -140,58 +212,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Key Focus Areas */}
-      {/* <section className="py-20 sm:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl sm:text-5xl font-bold mb-6">What We Do</h2>
-            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Comprehensive programs designed to create lasting impact
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              {
-                icon: BookOpen,
-                title: "Education",
-                description:
-                  "Quality education and literacy programs for all ages",
-              },
-              {
-                icon: Users,
-                title: "Youth Development",
-                description:
-                  "Internships, skill training, and mentorship programs",
-              },
-              {
-                icon: Award,
-                title: "Certification",
-                description:
-                  "Recognized credentials and achievement certificates",
-              },
-              {
-                icon: Heart,
-                title: "Community Care",
-                description: "Healthcare, welfare, and support initiatives",
-              },
-            ].map((item, index) => (
-              <Card
-                key={index}
-                className="p-6 hover:shadow-lg transition-shadow"
-              >
-                <div className="p-3 bg-accent/10 rounded-lg w-fit mb-4">
-                  <item.icon className="h-6 w-6 text-accent" />
-                </div>
-                <h3 className="text-lg font-semibold mb-2">{item.title}</h3>
-                <p className="text-muted-foreground text-sm">
-                  {item.description}
-                </p>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section> */}
       {/* Program Impact Areas */}
       <section className="py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -210,6 +230,17 @@ export default function Home() {
           {/* Impact Cards */}
           <div className="space-y-10">
             {[
+              {
+                title: "Udaan Project",
+                image: "/images/OPUS-foundation3.jpeg",
+                metrics: [
+                  "1000+ Rural Women Empowered",
+                  "75% Success Rate in Awareness Programs",
+                  "50+ Community Workshops Conducted",
+                ],
+                description:
+                  "The Udaan Project focuses on empowering rural women and communities through education, health awareness, and skill development initiatives. It aims to create sustainable change by providing resources and support for holistic growth.",
+              },
               {
                 title: "Education & Literacy",
                 image: "/images/i1.jpeg",

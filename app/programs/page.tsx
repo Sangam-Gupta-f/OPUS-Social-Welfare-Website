@@ -2,88 +2,109 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { BookOpen, Users, Briefcase, Globe, Heart, Brain } from "lucide-react";
+import {
+  BookOpen,
+  Users,
+  Briefcase,
+  Globe,
+  Heart,
+  Brain,
+  FlashlightIcon,
+} from "lucide-react";
 import ListStudents from "@/components/listStudents";
 
 export default function ProgramsPage() {
   const programs = [
     {
-      icon: BookOpen,
-      title: "Education Excellence",
+      icon: FlashlightIcon,
+      title: "उड़ान परियोजना",
       description:
-        "Comprehensive education programs for students of all ages, including literacy programs, skill development, and academic scholarships.",
+        "ग्रामीण क्षेत्रों में अनुसूचित जाति एवं जनजाति की महिलाओं को महिला शिक्षा, बाल शिक्षा, स्वास्थ्य, पोषण और सरकारी योजनाओं के प्रति जागरूक करते हुए। कार्यक्रम में महिला सशक्तिकरण, बालिकाओं की शिक्षा और गरीबी उन्मूलन के महत्व पर जानकारी साझा की गई।",
       highlights: [
-        "School support",
-        "Vocational training",
-        "Scholarships",
-        "Online learning",
+        "महिला शिक्षा एवं बालिका शिक्षा को बढ़ावा देना",
+        "महिला सशक्तिकरण एवं आत्मनिर्भरता",
+        "सरकारी योजनाओं एवं छात्रवृत्ति की जानकारी",
+        "गरीबी उन्मूलन एवं सामाजिक जागरूकता",
       ],
-      category: "Education",
+      category: "शिक्षा",
+    },
+    {
+      icon: BookOpen,
+      title: "उत्कृष्ट शिक्षा",
+      description:
+        "सभी आयु वर्ग के विद्यार्थियों के लिए व्यापक शिक्षा कार्यक्रम, जिनमें साक्षरता, कौशल विकास और शैक्षणिक छात्रवृत्ति शामिल हैं।",
+      highlights: [
+        "विद्यालय शिक्षा में सहयोग",
+        "व्यावसायिक प्रशिक्षण",
+        "छात्रवृत्ति",
+        "ऑनलाइन शिक्षा",
+      ],
+      category: "शिक्षा",
     },
     {
       icon: Users,
-      title: "Youth Empowerment",
+      title: "युवा सशक्तिकरण",
       description:
-        "Internship programs, mentorship, and career guidance designed to prepare youth for professional success.",
+        "युवाओं को व्यावसायिक सफलता के लिए तैयार करने हेतु इंटर्नशिप, मार्गदर्शन और करियर परामर्श कार्यक्रम।",
       highlights: [
-        "Internships",
-        "Mentorship",
-        "Career guidance",
-        "Leadership training",
+        "इंटर्नशिप",
+        "मार्गदर्शन",
+        "करियर परामर्श",
+        "नेतृत्व प्रशिक्षण",
       ],
-      category: "Youth",
+      category: "युवा",
     },
     {
       icon: Briefcase,
-      title: "Skill Development",
+      title: "कौशल विकास",
       description:
-        "Job-ready skill training programs in technical and soft skills to enhance employability.",
+        "रोजगार के अवसर बढ़ाने और युवाओं को आत्मनिर्भर बनाने के लिए तकनीकी एवं व्यक्तिगत कौशल का प्रशिक्षण।",
       highlights: [
-        "Technical skills",
-        "Soft skills",
-        "Certification",
-        "Job placement",
+        "तकनीकी कौशल",
+        "व्यक्तिगत कौशल",
+        "प्रमाणपत्र",
+        "रोजगार में सहायता",
       ],
-      category: "Skills",
+      category: "कौशल",
     },
     {
       icon: Globe,
-      title: "Community Outreach",
+      title: "सामुदायिक विकास",
       description:
-        "Community engagement initiatives focused on awareness, health, and social development.",
+        "जागरूकता, स्वास्थ्य और सामाजिक विकास पर केंद्रित सामुदायिक सहभागिता एवं जनकल्याण की पहल।",
       highlights: [
-        "Awareness campaigns",
-        "Health programs",
-        "Social support",
-        "Event management",
+        "जागरूकता अभियान",
+        "स्वास्थ्य कार्यक्रम",
+        "सामाजिक सहायता",
+        "सामुदायिक आयोजन",
       ],
-      category: "Community",
+      category: "समुदाय",
     },
     {
       icon: Heart,
-      title: "Women Empowerment",
+      title: "महिला सशक्तिकरण",
       description:
-        "Programs dedicated to supporting women&apos;s education, health, and economic independence.",
+        "महिलाओं की शिक्षा, स्वास्थ्य, आत्मनिर्भरता और आर्थिक स्वतंत्रता को बढ़ावा देने के लिए समर्पित कार्यक्रम।",
       highlights: [
-        "Women education",
-        "Health awareness",
-        "Income generation",
-        "Safety programs",
+        "महिला शिक्षा",
+        "स्वास्थ्य जागरूकता",
+        "आय सृजन के अवसर",
+        "महिला सुरक्षा कार्यक्रम",
       ],
-      category: "Welfare",
+      category: "जनकल्याण",
     },
     {
       icon: Brain,
-      title: "Child Development",
+      title: "बाल विकास",
       description:
-        "Focused programs for child welfare, education, and holistic development in underprivileged communities.",
+        "वंचित समुदायों के बच्चों के कल्याण, शिक्षा, पोषण और सर्वांगीण विकास के लिए विशेष कार्यक्रम।",
       highlights: [
-        "Child education",
-        "Nutrition support",
-        "Play therapy",
-        "Mentoring",
+        "बाल शिक्षा",
+        "पोषण सहायता",
+        "खेल एवं रचनात्मक गतिविधियाँ",
+        "मार्गदर्शन",
       ],
-      category: "Children",
+      category: "बच्चे",
     },
   ];
 
@@ -95,11 +116,11 @@ export default function ProgramsPage() {
       <section className="bg-gradient-to-r from-primary/10 to-secondary/10 py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h1 className="text-5xl sm:text-6xl font-bold mb-6 text-primary">
-            Our Programs
+            हमारे कार्यक्रम
           </h1>
           <p className="text-xl text-muted-foreground max-w-2xl">
-            Comprehensive initiatives designed to create sustainable impact
-            across education, youth development, and community welfare.
+            शिक्षा, युवा विकास और सामुदायिक कल्याण के क्षेत्र में सकारात्मक एवं
+            स्थायी बदलाव लाने के उद्देश्य से हमारी विभिन्न पहलें।
           </p>
         </div>
       </section>
@@ -121,13 +142,16 @@ export default function ProgramsPage() {
                   </div>
                   <Badge variant="secondary">{program.category}</Badge>
                 </div>
+
                 <h3 className="text-xl font-semibold mb-2">{program.title}</h3>
+
                 <p className="text-muted-foreground mb-4">
                   {program.description}
                 </p>
+
                 <div className="space-y-2">
                   <p className="text-sm font-medium text-foreground">
-                    Key Areas:
+                    प्रमुख कार्यक्षेत्र:
                   </p>
                   <ul className="space-y-1">
                     {program.highlights.map((highlight, i) => (
@@ -151,34 +175,34 @@ export default function ProgramsPage() {
       <section className="bg-white dark:bg-slate-950 py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-4xl font-bold mb-12 text-center">
-            How Our Programs Work
+            हमारे कार्यक्रम कैसे कार्य करते हैं?
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             {[
               {
                 step: "01",
-                title: "Assessment",
+                title: "आवश्यकता का आकलन",
                 description:
-                  "We identify community needs and individual requirements through comprehensive assessment.",
+                  "हम व्यापक आकलन के माध्यम से समुदाय की आवश्यकताओं और व्यक्तियों की जरूरतों को समझते हैं।",
               },
               {
                 step: "02",
-                title: "Design",
+                title: "योजना निर्माण",
                 description:
-                  "Custom programs are designed to address specific needs and maximize impact.",
+                  "विशिष्ट आवश्यकताओं को पूरा करने और अधिकतम सकारात्मक प्रभाव लाने के लिए विशेष योजनाएँ तैयार की जाती हैं।",
               },
               {
                 step: "03",
-                title: "Implementation",
+                title: "क्रियान्वयन",
                 description:
-                  "Programs are delivered with dedicated support and continuous monitoring.",
+                  "समर्पित सहयोग और निरंतर निगरानी के साथ कार्यक्रमों को सफलतापूर्वक संचालित किया जाता है।",
               },
               {
                 step: "04",
-                title: "Evaluation",
+                title: "मूल्यांकन",
                 description:
-                  "We track outcomes and feedback to ensure program effectiveness and improvements.",
+                  "कार्यक्रमों की प्रभावशीलता सुनिश्चित करने और उनमें सुधार लाने के लिए परिणामों एवं प्रतिक्रियाओं का मूल्यांकन किया जाता है।",
               },
             ].map((item, index) => (
               <div key={index} className="text-center">
@@ -200,24 +224,27 @@ export default function ProgramsPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="bg-gradient-to-r from-primary/10 to-secondary/10 rounded-2xl p-8 sm:p-12 text-center">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-              Get Involved in Our Programs
+              हमारे कार्यक्रमों से जुड़ें
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
-              Whether you want to participate, volunteer, or contribute, there
-              are many ways to be part of our mission.
+              चाहे आप हमारे कार्यक्रमों में भाग लेना चाहते हों, स्वयंसेवक बनना
+              चाहते हों या अपना योगदान देना चाहते हों, हमारे मिशन से जुड़ने के
+              कई अवसर उपलब्ध हैं।
             </p>
+
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
                 href="/contact"
                 className="px-8 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90 transition-colors"
               >
-                Join a Program
+                कार्यक्रम से जुड़ें
               </a>
+
               <a
                 href="/contact"
                 className="px-8 py-3 border-2 border-primary text-primary rounded-lg font-semibold hover:bg-primary/5 transition-colors"
               >
-                Volunteer With Us
+                हमारे साथ स्वयंसेवक बनें
               </a>
             </div>
           </div>

@@ -12,6 +12,11 @@ export default function GalleryPage() {
       category: "Education",
     },
     {
+      title: "Empowering Rural Women, Building a Stronger Society",
+      image: "/images/OPUS-foundation1.jpeg",
+      category: "Women Empowerment",
+    },
+    {
       title: "Women Empowerment Workshop",
       image: "/images/i1.jpeg",
       category: "Women Empowerment",
@@ -49,6 +54,24 @@ export default function GalleryPage() {
       title: "Children Learning Center",
       image:
         "https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=1200&auto=format&fit=crop",
+      category: "Education",
+    },
+    {
+      title: "Children Learning Center",
+      image: "/images/OPUS-foundation4.jpeg",
+
+      category: "Education",
+    },
+    {
+      title: "Rural Empowerment & Community Development",
+      image: "/images/OPUS-foundation3.jpeg",
+
+      category: "Education",
+    },
+    {
+      title: "Together for Human Rights and Empowerment",
+      image: "/images/OPUS-foundation6.jpeg",
+
       category: "Education",
     },
   ];
